@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodHub Restaurant</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <h1>FoodHub</h1>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="cart.html">Cart 🛒</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero" style="background-image:url(./images/10.jpe);">
+
+    <div class="hero-text">
+        <h2>Delicious Food Delivered To You</h2>
+
+        <p>
+            Enjoy delicious meals from different cuisines
+            delivered directly to your doorstep.
+        </p>
+
+        <a href="menu.html" class="btn">Order Now</a>
+    </div>
+
+</section>
+
+
+<section class="cuisines">
+
+    <h2>Explore Our Cuisines</h2>
+
+    <div class="cuisine-container">
+
+        <div class="cuisine-card">
+            <img src="./images/1.jpg">
+
+            <h3>Nigerian Cuisine</h3>
+            <p>Jollof rice, fried rice, chicken and more.</p>
+        </div>
+
+
+        <div class="cuisine-card">
+            <img src="./images/12.jpeg">
+                
+
+            <h3>Italian Cuisine</h3>
+            <p>Pizza, pasta and delicious Italian dishes.</p>
+        </div>
+
+
+        <div class="cuisine-card">
+            <img src="./images/4.jpe">
+
+            <h3>American Cuisine</h3>
+            <p>Burgers, fries and tasty grilled meals.</p>
+        </div>
+
+
+        <div class="cuisine-card">
+            <img src="./images/10.jpe">
+
+            <h3>Japanese Cuisine</h3>
+            <p>Sushi and other Japanese specialties.</p>
+        </div>
+
+         <div class="cuisine-card">
+            <img src="./images/11.jpe">
+
+            <h3>Indian Cuisine</h3>
+            <p>Sushi and other Japanese specialties.</p>
+        </div>
+
+         <div class="cuisine-card">
+            <img src="./images/13.jpe">
+
+            <h3>African Cuisine</h3>
+            <p>Sushi and other Japanese specialties.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="featured">
+
+    <h2>Popular Meals</h2>
+
+    <div class="food-container">
+
+        <div class="food-card">
+
+            <img src="./images/1.jpg">
+
+            <h3>Jollof Rice & Chicken</h3>
+
+            <p>₦5,000</p>
+
+            <button onclick="addToCart('Jollof Rice & Chicken', 5000)">
+                Add to Cart
+            </button>
+
+        </div>
+
+
+        <div class="food-card">
+
+            <img src="./images/12.jpeg">
+
+            <h3>Chicken Pizza</h3>
+
+            <p>₦8,000</p>
+
+            <button onclick="addToCart('Chicken Pizza', 8000)">
+                Add to Cart
+            </button>
+
+        </div>
+
+
+        <div class="food-card">
+
+            <img src="./images/3.jpg">
+
+            <h3>Cheese Burger</h3>
+
+            <p>₦6,000</p>
+
+            <button onclick="addToCart('Cheese Burger', 6000)">
+                Add to Cart
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<footer>
+    <p>© 2026 FoodHub Restaurant</p>
+</footer>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
